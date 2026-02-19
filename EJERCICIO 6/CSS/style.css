@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+
+:root{
+--Moderate_violet: hsl(263, 55%, 52%);
+--Very_dark_grayish_blue: hsl(217, 19%, 35%);
+--Very_dark_blackish_blue: hsl(219, 29%, 14%);
+--White: hsl(0, 0%, 100%);
+
+
+--Light_gray: hsl(0, 0%, 81%);
+--Light_grayish_blue: hsl(210, 46%, 95%);
+
+
+--Mobile: 375px;
+--Desktop: 1440px;
+}
+
+/* CLASES DE GOOGLE FONTS */
+
+.barlow-medium {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.barlow-semibold {
+  font-family: "Barlow Semi Condensed", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+/* ///////////////// */
+
+body {
+    width: var(--Mobile);
+    margin-inline: auto;
+    background-color: var(--Light_grayish_blue);
+
+}
+ 
+main {
+    display: flex;
+    flex-direction: column;
+    margin-inline: auto;
+    align-items: center;
+    gap: 40px;
+   
+}
+ 
+.Daniel {
+    grid-area: Daniel;
+    border: 1px solid rgba(104, 101, 101, 0.353);
+    width: 325px;
+    padding: 20px;
+    background-color: var(--Moderate_violet);
+    border-radius: 5px;
+
+    
+
+}
+
+.Jonathan {
+    grid-area: Jonathan;
+    border: 1px solid rgba(104, 101, 101, 0.353);
+    width: 325px;
+    padding: 20px;
+    background-color: var(--Very_dark_grayish_blue);
+    border-radius: 5px;
+}
+
+.Jeanette {
+    grid-area: Jeanette;
+    border: 1px solid rgba(255, 255, 255, 0.306);
+    width: 325px;
+    padding: 20px;
+    background-color: var(--White);
+    border-radius: 5px;
+    box-shadow: 2px 0px 0px lightblue;
+    
+
+}
+.Patrick {
+    grid-area: Patrick;
+   border: 1px solid rgba(104, 101, 101, 0.353);
+    width: 325px;
+    padding: 20px;
+    background-color: var(--Very_dark_blackish_blue);
+    border-radius: 5px;
+}
+
+.Kira {
+    grid-area: Kira;
+   border: 1px solid rgba(255, 255, 255, 0.306);
+    width: 325px;
+    padding: 20px;
+    background-color: var(--White);
+    border-radius: 5px;
+    box-shadow: 2px 0px 0px lightblue;
+}
+
+.titulo {
+    color: var(--Light_grayish_blue);
+    font-size: 125%;
+    
+
+}
+.titulo-negro {
+    color: var(--Very_dark_grayish_blue);
+}
+
+.h3 {
+
+    color: var(--Light_gray);
+    font-size: 110%;
+}
+
+.h3-oscuro {
+
+    color: var(--Very_dark_grayish_blue);
+    font-size:110% ;
+}
+
+
+.texto {
+    color: var(--Light_grayish_blue);
+    font-size: 170%;
+}
+
+.texto-negro {
+    color: var(--Very_dark_grayish_blue);
+    font-size: 170%;
+}
+
+.icono {
+    border-radius: 30px;
+
+}
+
+@media (min-width: 1440px) {
+
+body {
+    width: var(--Desktop);
+}
+ 
+main {
+    display:grid;
+    grid-template-areas: 
+    "Daniel Daniel Jonathan Kira "
+    "Jeanette Patrick Patrick Kira";
+}
+
+.Daniel {
+    width: auto;
+}
+
+.Jonathan {
+    width: auto;
+    height: 400px;
+}
+
+.Jeanette {
+    width: auto;
+    height: 350px;
+}
+
+.Patrick {
+    width: auto;
+    height: 350px;
+}
+
+.Kira {
+    width: auto;
+    height: 830px;
+    /* border: 1px solid black; */
+}
+
+}
+
+
